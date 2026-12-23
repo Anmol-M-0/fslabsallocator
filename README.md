@@ -1,6 +1,10 @@
 # fslabsallocator
 
-A fast, general-purpose memory allocator for Rust, **written entirely in Rust**.
+**We are building `fslabsallocator` for AI.**
+
+A fast, pure-Rust memory allocator designed for modern AI infrastructure —
+inference engines, serving pipelines, tokenizers, vector/RAG backends, and
+agentic runtimes — **written entirely in Rust**.
 
 fslabsallocator is the successor of [`tikv-jemallocator`]. Instead of building
 and linking the jemalloc C library, it is backed by `fslabsallocator-core`, an
@@ -22,6 +26,35 @@ static GLOBAL: Fslabs = Fslabs;
 
 Or add `fslabsallocator-global` as a dependency and `use fslabsallocator_global as _;`.
 
+## Why we're building this for AI
+
+Modern AI workloads stress host memory differently than typical CRUD apps:
+bursty traffic, huge transient buffers, heavy cross-thread handoffs, and tight
+latency budgets. `fslabsallocator` is our foundation for tackling those
+demands in pure Rust:
+
+* **Large buffers & zero-copy growth.** Growing context buffers, staging
+  arrays, and embedding batches benefit from cached huge mappings and
+  `mremap`-backed growth (see [Performance](#performance): `11 ms` vs
+  `1196–1569 ms` on jemalloc for 64 MiB growth; `3.8 ms` vs `83 ms` for
+  8–32 MiB alloc/free churn).
+* **Cross-thread pipelines.** Tokenizers, request batchers, and async serving
+  workers routinely allocate on one thread and free on another. Per-thread
+  pointer stacks avoid writing to freed blocks (no cache-line ping-pong), and
+  batched transfer caches keep producer→consumer handoffs fast.
+* **Fast reclamation under spikes.** When a burst ends, unused memory goes back
+  to the OS instead of staying stranded (`164 MiB` RSS after freeing 1 GiB vs
+  `630 MiB` on jemalloc and `1086 MiB` on glibc), with explicit `purge()` and
+  `snapshot()` hooks for capacity control.
+* **Zero C toolchain.** No C compiler, `build.rs`, git submodule, or
+  `unsafe extern` symbols — drop it straight into Rust AI stacks and
+  cross-compile cleanly.
+
+Today this is a fast, general-purpose host-memory allocator engine (not a
+GPU/CUDA device allocator). We are actively building it toward AI-first
+workloads, telemetry, and serving reliability — check [`docs/LIMITS.md`](docs/LIMITS.md)
+for measured limits and open trade-offs.
+
 ## Crates
 
 | crate | replaces | contents |
@@ -33,7 +66,7 @@ Or add `fslabsallocator-global` as a dependency and `use fslabsallocator_global 
 
 ## Design
 
-The full description is in [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md).
+The full description is in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 * **Size classes.** Requests up to 256 KiB are rounded to one of 53 classes
   laid out like jemalloc's (8, 16, 32, 48 ... 128, then four per doubling).
@@ -71,7 +104,7 @@ The full description is in [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md).
 Measured on a 4-core x86_64 Linux container against `tikv-jemallocator` 0.6
 and glibc, each as the real global allocator in its own process (medians;
 lower is better). Full tables, memory measurements and caveats are in
-[`docs/LIMITS.md`](../docs/LIMITS.md). Reproduce with `tools/limits/run.sh`
+[`docs/LIMITS.md`](docs/LIMITS.md). Reproduce with `tools/limits/run.sh`
 and `tools/direct-bench`.
 
 | workload | fslabsallocator | jemalloc | glibc |
@@ -96,7 +129,7 @@ and `tools/direct-bench`.
 * Export `fslabsallocator_ctl::snapshot()` (allocated / active / mapped) to
   your metrics. It takes the allocator's locks briefly, so sample it, don't
   call it per request.
-* Read [`docs/LIMITS.md`](../docs/LIMITS.md) before replacing jemalloc. The
+* Read [`docs/LIMITS.md`](docs/LIMITS.md) before replacing jemalloc. The
   most likely blockers are reliance on `mallctl` keys or heap profiling, and C
   code that expected jemalloc to replace `malloc`.
 * Roll out gradually and compare RSS and tail latency with your current
@@ -105,7 +138,7 @@ and `tools/direct-bench`.
 ## Differences from tikv-jemallocator
 
 * The type is `Fslabs`. A deprecated `Jemalloc` alias eases migration (see
-  [`docs/MIGRATING.md`](../docs/MIGRATING.md)).
+  [`docs/MIGRATING.md`](docs/MIGRATING.md)).
 * `fslabsallocator-ctl` is a plain Rust API. There is no string-keyed
   `mallctl`, no heap profiling, no `malloc_conf` and no background threads.
 * The engine does not export C `malloc`/`free` symbols, so it cannot replace
@@ -115,11 +148,11 @@ and `tools/direct-bench`.
 
 | document | contents |
 |---|---|
-| [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) | how the engine works: classes, spans, caches, arenas, memory return, locking |
-| [`docs/LIMITS.md`](../docs/LIMITS.md) | measured comparison with tikv-jemallocator, and every known limit |
-| [`docs/REGRESSION_REPORT.md`](../docs/REGRESSION_REPORT.md) | the regression campaign and its results |
-| [`docs/TESTING.md`](../docs/TESTING.md) | how to run every test suite and tool |
-| [`docs/MIGRATING.md`](../docs/MIGRATING.md) | moving from tikv-jemallocator, with an API mapping |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | how the engine works: classes, spans, caches, arenas, memory return, locking |
+| [`docs/LIMITS.md`](docs/LIMITS.md) | measured comparison with tikv-jemallocator, and every known limit |
+| [`docs/REGRESSION_REPORT.md`](docs/REGRESSION_REPORT.md) | the regression campaign and its results |
+| [`docs/TESTING.md`](docs/TESTING.md) | how to run every test suite and tool |
+| [`docs/MIGRATING.md`](docs/MIGRATING.md) | moving from tikv-jemallocator, with an API mapping |
 
 ## License
 
