@@ -5,7 +5,7 @@ authors = [
     "Anmol Maniyar <amaniyar000@gmail.com>",
     "FinSentry Labs <info@finsentry.app> (https://finsentry.app)",
 ]
-license-file = "LICENSE"
+license = "Apache-2.0"
 readme = "README.md"
 keywords = ["allocator", "slab", "malloc", "global_allocator"]
 categories = ["memory-management"]

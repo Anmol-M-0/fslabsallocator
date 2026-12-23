@@ -13,7 +13,7 @@ This software (`fslabsallocator`) is a FinSentry Labs development and is
 donated to the public to freely use, share, modify, distribute, and
 evolve as time passes for any lawful, good-faith purpose.
 
-Subject to Your ongoing compliance with `LICENSE` (specifically
+Subject to Your ongoing compliance with `LICENSE-FINSENTRY` (specifically
 including Section 5.2 — Patent Litigation Termination and Section 12 —
 Good-Faith Use and Prohibited Uses), and to the maximum extent permitted
 by applicable law, FinSentry Labs hereby grants to You a worldwide,
@@ -27,23 +27,28 @@ good-faith users, this grant is perpetual and irrevocable.
 Prohibited Uses Exclusion
 -------------------------
 
+Note: This file supplements the FinSentry Labs Public License, Version 1.0
+(`LICENSE-FINSENTRY`). If You elect the Apache License, Version 2.0
+(`LICENSE-APACHE`), Your patent grant and patent-litigation termination
+terms are governed solely by Section 3 of `LICENSE-APACHE`.
+
 NO patent license or right is granted under this notice for any use
-prohibited by Section 12.2 of `LICENSE`, including directly or
+prohibited by Section 12.2 of `LICENSE-FINSENTRY`, including directly or
 indirectly researching, designing, developing, testing, simulating,
 manufacturing, deploying, targeting, guiding, or operating weapons,
 weapon systems, munitions, explosives, military combat systems,
 autonomous lethal weapon systems, weapon delivery systems, or activities
 intended to violate fundamental human rights or cause physical injury,
 death, or unlawful harm. If You engage in any prohibited use described
-in Section 12.2 of `LICENSE`, this patent grant does not apply and
-terminates immediately and automatically without notice.
+in Section 12.2 of `LICENSE-FINSENTRY`, this patent grant does not apply
+and terminates immediately and automatically without notice.
 
-Additionally, consistent with Section 5.2 of `LICENSE`, if You initiate
-litigation against any entity by asserting a patent infringement claim
-(excluding declaratory judgment actions, counter-claims, and
+Additionally, consistent with Section 5.2 of `LICENSE-FINSENTRY`, if You
+initiate litigation against any entity by asserting a patent infringement
+claim (excluding declaratory judgment actions, counter-claims, and
 cross-claims) alleging that a Contributor Version directly or indirectly
 infringes any patent, all patent rights granted to You under this notice
-and under Section 2.1 of `LICENSE` shall terminate.
+and under Section 2.1 of `LICENSE-FINSENTRY` shall terminate.
 
 Scope and Clarifications
 ------------------------
@@ -58,17 +63,17 @@ Scope and Clarifications
    use the trademarks, service marks, trade names, or logos of FinSentry
    Labs, `finsentry.app`, or any contributor.
 
-3. No Warranty: As stated in `LICENSE`, this software is provided "AS IS"
-   without warranty of any kind, express or implied, and without
-   liability for damages.
+3. No Warranty: As stated in `LICENSE-FINSENTRY`, this software is
+   provided "AS IS" without warranty of any kind, express or implied,
+   and without liability for damages.
 
 4. Dispute Resolution: Any dispute, claim, or controversy relating to
    this notice or the patent grant herein is governed by Sections 8 and
-   11 of `LICENSE`, including mandatory arbitration with FinSentry Labs
-   as the mandatory arbitrator, to the maximum extent permitted by
-   applicable law.
+   11 of `LICENSE-FINSENTRY`, including mandatory arbitration with
+   FinSentry Labs as the mandatory arbitrator, to the maximum extent
+   permitted by applicable law.
 
 5. Disclaimer: This notice expresses FinSentry Labs' public grant and
    intent and does not constitute legal advice. It supplements, and does
-   not replace, the terms in `LICENSE` and `NOTICE`.
+   not replace, the terms in `LICENSE-FINSENTRY` and `NOTICE`.
 

@@ -3,7 +3,7 @@ name = "limits"
 version = "0.1.0"
 edition = "2021"
 authors = ["Anmol Maniyar <amaniyar000@gmail.com>", "FinSentry Labs <info@finsentry.app> (https://finsentry.app)"]
-license-file = "../../LICENSE"
+license = "Apache-2.0"
 [dependencies]
 fslabsallocator = { path = "../../fslabsallocator", optional = true }
 fslabsallocator-ctl = { path = "../../fslabsallocator-ctl", optional = true }

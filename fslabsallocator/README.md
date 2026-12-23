@@ -125,13 +125,14 @@ and `tools/direct-bench`.
 
 Copyright (c) 2026 Anmol Maniyar, FinSentry Labs <info@finsentry.app> ([finsentry.app](https://finsentry.app)).
 
-Licensed under the [FinSentry Labs Public License, Version 1.0](LICENSE)
-(custom modified license derived from `MPL-2.0`). You may use it for
-whatever you want in good faith (including commercial use), **except**
-that weapons development, munitions, military combat/targeting systems,
-weapon delivery systems, and other harmful uses defined in Section 12 of
-[LICENSE](LICENSE) are strictly prohibited. See
-[PATENTS](../PATENTS) for the matching good-faith patent grant, and
+Dual-licensed, at your option, under either:
+
+* [Apache License, Version 2.0](LICENSE-APACHE) (default SPDX metadata in `Cargo.toml`)
+* [FinSentry Labs Public License, Version 1.0](LICENSE-FINSENTRY) (custom license derived from `MPL-2.0` with binding good-faith / no-weapons restrictions and [PATENTS](../PATENTS))
+
+See [NOTICE](NOTICE) for attribution and FinSentry Labs' good-faith /
+no-weapons / fair-use / no-litigation notice (informational only under
+Apache-2.0 Section 4(d); does not modify Apache-2.0), and
 [tldr-license.md](../tldr-license.md) for a plain-English summary.
 
 [`tikv-jemallocator`]: https://github.com/tikv/jemallocator

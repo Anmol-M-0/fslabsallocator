@@ -1,10 +1,13 @@
 // Copyright (c) 2026 Anmol Maniyar <amaniyar000@gmail.com>, FinSentry Labs <info@finsentry.app> (https://finsentry.app)
-// This Source Code Form is subject to the terms of the FinSentry Labs
-// Public License, v. 1.0 (good-faith use only; no weapons development or
-// prohibited uses). If a copy of this License was not distributed with
-// this file, refer to the LICENSE file in the root of this repository.
-// This Source Code Form is "Incompatible With Secondary Licenses", as
-// defined by the FinSentry Labs Public License, v. 1.0.
+//
+// Licensed under either of:
+//   * Apache License, Version 2.0 (see LICENSE-APACHE or http://www.apache.org/licenses/LICENSE-2.0)
+//   * FinSentry Labs Public License, Version 1.0 (see LICENSE-FINSENTRY)
+// at your option.
+//
+// Under the FinSentry Labs Public License, Version 1.0, this Source Code Form
+// is "Incompatible With Secondary Licenses". See NOTICE for attribution and
+// good-faith notices.
 
 //! Virtual memory from the operating system.
 //!

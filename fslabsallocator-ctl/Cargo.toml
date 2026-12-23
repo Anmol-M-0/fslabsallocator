@@ -2,7 +2,7 @@
 name = "fslabsallocator-ctl"
 version = "0.1.0"
 authors = ["Anmol Maniyar <amaniyar000@gmail.com>", "FinSentry Labs <info@finsentry.app> (https://finsentry.app)"]
-license-file = "LICENSE"
+license = "Apache-2.0"
 edition = "2021"
 rust-version = "1.79"
 categories = ["memory-management", "development-tools"]

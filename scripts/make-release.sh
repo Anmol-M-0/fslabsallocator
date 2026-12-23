@@ -36,7 +36,7 @@ echo "== source"
 git archive --format=tar --prefix=source/ HEAD | tar -x -C "$out"
 cp -r docs "$out/docs"
 sed "s#(\.\./docs/#(docs/#g" fslabsallocator/README.md > "$out/README.md"
-cp CHANGELOG.md LICENSE NOTICE PATENTS tldr-license.md "$out/"
+cp LICENSE-APACHE LICENSE-FINSENTRY NOTICE PATENTS tldr-license.md "$out/"
 
 (cd "$out" && find . -type f ! -name CHECKSUMS.sha256 -print0 | sort -z | xargs -0 sha256sum > CHECKSUMS.sha256)
 (cd dist && zip -qr "$name.zip" "$name")

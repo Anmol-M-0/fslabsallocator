@@ -1,12 +1,31 @@
 fslabsallocator
 Copyright (c) 2026 Anmol Maniyar <amaniyar000@gmail.com>, FinSentry Labs <info@finsentry.app> (https://finsentry.app)
 
-This project is licensed under the FinSentry Labs Public License,
-Version 1.0 (a custom modified license derived from MPL-2.0). Under
-this license, you may use, modify, and distribute this software for any
-lawful, good-faith purpose, including commercial use — however, weapons
-development, munitions, military combat/targeting systems, weapon
-delivery systems, and other harmful uses described in Section 12 of
-LICENSE are strictly prohibited. See the LICENSE file in this directory
-for the full license text, and PATENTS for the conditional patent grant.
+This software is dual-licensed, at your option, under either:
 
+  - Apache License, Version 2.0 (see LICENSE-APACHE or
+    http://www.apache.org/licenses/LICENSE-2.0); OR
+  - FinSentry Labs Public License, Version 1.0 (see LICENSE-FINSENTRY).
+
+Good-Faith Notice
+-----------------
+This project was developed and published by FinSentry Labs in good faith
+for lawful, constructive, and fair use. We ask that you do not use this
+software for weapons development, munitions, military combat or targeting
+systems, weapon delivery systems, unlawful surveillance, or other harmful
+purposes, and that any concerns or disputes be raised in good faith rather
+than through unnecessary litigation.
+
+Effect on Each License Option
+-----------------------------
+- If you elect the Apache License, Version 2.0 (LICENSE-APACHE): this
+  NOTICE file is provided for attribution and informational purposes only
+  under Section 4(d) of the Apache License, Version 2.0, and does NOT
+  modify or add binding restrictions to that license. Patent grants and
+  patent-litigation termination are governed by Section 3 of
+  LICENSE-APACHE. Fair use rights are unaffected.
+- If you elect the FinSentry Labs Public License, Version 1.0
+  (LICENSE-FINSENTRY): the good-faith use terms, prohibited-use
+  restrictions (Section 12), and dispute-resolution provisions (Sections 8
+  and 11) in LICENSE-FINSENTRY apply in full, together with the
+  conditional patent grant in PATENTS.
