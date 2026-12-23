@@ -1,0 +1,20 @@
+[package]
+name = "fslabsallocator-core"
+version = "0.1.0"
+authors = ["Anmol Maniyar <amaniyar000@gmail.com>", "FinSentry Labs <info@finsentry.app> (https://finsentry.app)"]
+license-file = "LICENSE"
+edition = "2021"
+rust-version = "1.79"
+readme = "README.md"
+keywords = ["allocator", "slab", "malloc"]
+categories = ["memory-management"]
+description = """
+Pure-Rust slab/size-class memory allocator engine behind fslabsallocator
+(no C code, no jemalloc).
+"""
+
+[dependencies]
+libc = { version = "0.2.8", default-features = false }
+
+[features]
+default = []

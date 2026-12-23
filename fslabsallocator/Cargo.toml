@@ -1,0 +1,39 @@
+[package]
+name = "fslabsallocator"
+version = "0.1.0"
+authors = [
+    "Anmol Maniyar <amaniyar000@gmail.com>",
+    "FinSentry Labs <info@finsentry.app> (https://finsentry.app)",
+]
+license-file = "LICENSE"
+readme = "README.md"
+keywords = ["allocator", "slab", "malloc", "global_allocator"]
+categories = ["memory-management"]
+description = """
+A fast, pure-Rust slab memory allocator (a C-free successor to tikv-jemallocator).
+"""
+edition = "2021"
+rust-version = "1.79"
+
+[lib]
+bench = false
+
+[[test]]
+name = "allocator_api"
+required-features = ["alloc_trait"]
+
+[[bench]]
+name = "compare"
+harness = false
+
+[dependencies]
+fslabsallocator-core = { path = "../fslabsallocator-core", version = "0.1.0" }
+
+[dev-dependencies]
+libc = "0.2"
+fslabsallocator-ctl = { path = "../fslabsallocator-ctl" }
+
+[features]
+default = []
+# Implement the unstable `core::alloc::Allocator` trait (nightly toolchain).
+alloc_trait = []

@@ -1,0 +1,16 @@
+[package]
+name = "fslabsallocator-global"
+version = "0.1.0"
+authors = ["Anmol Maniyar <amaniyar000@gmail.com>", "FinSentry Labs <info@finsentry.app> (https://finsentry.app)"]
+edition = "2021"
+rust-version = "1.79"
+license-file = "LICENSE"
+readme = "README.md"
+keywords = ["allocator", "global_allocator"]
+categories = ["memory-management"]
+description = """
+Sets `fslabsallocator` as the `#[global_allocator]`.
+"""
+
+[dependencies]
+fslabsallocator = { version = "0.1.0", path = "../fslabsallocator" }

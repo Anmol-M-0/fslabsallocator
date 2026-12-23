@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "fslabsallocator-core",
+    "fslabsallocator",
+    "fslabsallocator-ctl",
+    "fslabsallocator-global",
+]
+
+[profile.bench]
+debug = true

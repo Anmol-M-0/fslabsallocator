@@ -1,0 +1,20 @@
+[package]
+name = "limits"
+version = "0.1.0"
+edition = "2021"
+authors = ["Anmol Maniyar <amaniyar000@gmail.com>", "FinSentry Labs <info@finsentry.app> (https://finsentry.app)"]
+license-file = "../../LICENSE"
+[dependencies]
+fslabsallocator = { path = "../../fslabsallocator", optional = true }
+fslabsallocator-ctl = { path = "../../fslabsallocator-ctl", optional = true }
+tikv-jemallocator = { version = "0.6", optional = true }
+tikv-jemalloc-ctl = { version = "0.6", optional = true, features = ["stats"] }
+tikv-jemalloc-sys = { version = "0.6", optional = true }
+[features]
+fslabs = ["fslabsallocator", "fslabsallocator-ctl"]
+jemalloc = ["tikv-jemallocator", "tikv-jemalloc-ctl", "tikv-jemalloc-sys"]
+system = []
+[workspace]
+
+[profile.release]
+debug = true

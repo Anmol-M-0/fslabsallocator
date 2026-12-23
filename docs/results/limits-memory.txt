@@ -1,0 +1,15 @@
+retain       0          fslabs    peak 1177 MiB, after free 164 MiB, after 12s 164 MiB, after purge 1 MiB
+retain       0          jemalloc  peak 1197 MiB, after free 630 MiB, after 12s 630 MiB, after purge 21 MiB
+retain       0          system    peak 1150 MiB, after free 1086 MiB, after 12s 1086 MiB, after purge 1086 MiB
+frag         0          fslabs    live 102 MiB -> rss 1244 MiB (12.15x); +256 MiB of 1000B objects -> rss 1510 MiB
+frag         0          jemalloc  live 102 MiB -> rss 1213 MiB (11.85x); +256 MiB of 1000B objects -> rss 1494 MiB
+frag         0          system    live 102 MiB -> rss 1278 MiB (12.49x); +256 MiB of 1000B objects -> rss 1283 MiB
+threads_mem  1000       fslabs    842 KiB per thread
+threads_mem  1000       jemalloc  889 KiB per thread
+threads_mem  1000       system    790 KiB per thread
+bigheap      4          fslabs    1MiB alloc+free x20k 0.6 ms, 200k new 3000B 229.8 ms
+bigheap      4          jemalloc  1MiB alloc+free x20k 5.3 ms, 200k new 3000B 271.7 ms
+bigheap      4          system    1MiB alloc+free x20k 0.5 ms, 200k new 3000B 220.6 ms
+oom          0          fslabs    reached 4032 MiB of 4096 MiB limit; 1000 / 1000 small allocs ok after
+oom          0          jemalloc  reached 3392 MiB of 4096 MiB limit; 1000 / 1000 small allocs ok after
+oom          0          system    reached 4032 MiB of 4096 MiB limit; 1000 / 1000 small allocs ok after

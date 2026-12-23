@@ -1,0 +1,13 @@
+[package]
+name = "allocbench"
+version = "0.1.0"
+edition = "2021"
+authors = ["Anmol Maniyar <amaniyar000@gmail.com>", "FinSentry Labs <info@finsentry.app> (https://finsentry.app)"]
+license-file = "../../LICENSE"
+[dependencies]
+fslabsallocator = { path = "../../fslabsallocator" }
+tikv-jemallocator = "0.6"
+[workspace]
+
+[profile.release]
+debug = true

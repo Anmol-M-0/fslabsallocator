@@ -1,0 +1,74 @@
+PATENT NOTICE
+=============
+
+Project: fslabsallocator
+Developer / Organization: FinSentry Labs
+Copyright: (c) 2026 Anmol Maniyar <amaniyar000@gmail.com>,
+           FinSentry Labs <info@finsentry.app> (https://finsentry.app)
+
+Public Patent Grant and Dedication (Good-Faith Use Only)
+---------------------------------------------------------
+
+This software (`fslabsallocator`) is a FinSentry Labs development and is
+donated to the public to freely use, share, modify, distribute, and
+evolve as time passes for any lawful, good-faith purpose.
+
+Subject to Your ongoing compliance with `LICENSE` (specifically
+including Section 5.2 — Patent Litigation Termination and Section 12 —
+Good-Faith Use and Prohibited Uses), and to the maximum extent permitted
+by applicable law, FinSentry Labs hereby grants to You a worldwide,
+non-exclusive, royalty-free, no-charge patent license under any patent
+claims now or hereafter owned, controlled, or licensable by FinSentry
+Labs that are necessarily infringed by making, having made, using,
+offering to sell, selling, importing, sharing, modifying, or otherwise
+transferring this software, alone or as evolved over time. For compliant
+good-faith users, this grant is perpetual and irrevocable.
+
+Prohibited Uses Exclusion
+-------------------------
+
+NO patent license or right is granted under this notice for any use
+prohibited by Section 12.2 of `LICENSE`, including directly or
+indirectly researching, designing, developing, testing, simulating,
+manufacturing, deploying, targeting, guiding, or operating weapons,
+weapon systems, munitions, explosives, military combat systems,
+autonomous lethal weapon systems, weapon delivery systems, or activities
+intended to violate fundamental human rights or cause physical injury,
+death, or unlawful harm. If You engage in any prohibited use described
+in Section 12.2 of `LICENSE`, this patent grant does not apply and
+terminates immediately and automatically without notice.
+
+Additionally, consistent with Section 5.2 of `LICENSE`, if You initiate
+litigation against any entity by asserting a patent infringement claim
+(excluding declaratory judgment actions, counter-claims, and
+cross-claims) alleging that a Contributor Version directly or indirectly
+infringes any patent, all patent rights granted to You under this notice
+and under Section 2.1 of `LICENSE` shall terminate.
+
+Scope and Clarifications
+------------------------
+
+1. Original Work Only: This patent notice applies solely to original
+   developments and contributions authored by FinSentry Labs and its
+   copyright holders above. Any third-party or upstream files explicitly
+   identified in `NOTICE` remain governed by their own respective
+   licenses and notices.
+
+2. No Trademarks or Endorsement: This notice does not grant permission to
+   use the trademarks, service marks, trade names, or logos of FinSentry
+   Labs, `finsentry.app`, or any contributor.
+
+3. No Warranty: As stated in `LICENSE`, this software is provided "AS IS"
+   without warranty of any kind, express or implied, and without
+   liability for damages.
+
+4. Dispute Resolution: Any dispute, claim, or controversy relating to
+   this notice or the patent grant herein is governed by Sections 8 and
+   11 of `LICENSE`, including mandatory arbitration with FinSentry Labs
+   as the mandatory arbitrator, to the maximum extent permitted by
+   applicable law.
+
+5. Disclaimer: This notice expresses FinSentry Labs' public grant and
+   intent and does not constitute legal advice. It supplements, and does
+   not replace, the terms in `LICENSE` and `NOTICE`.
+
