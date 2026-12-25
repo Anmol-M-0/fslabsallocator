@@ -149,6 +149,7 @@ and `tools/direct-bench`.
 | document | contents |
 |---|---|
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | how the engine works: classes, spans, caches, arenas, memory return, locking |
+| [`docs/AI_MEMORY_REQUIREMENTS.md`](docs/AI_MEMORY_REQUIREMENTS.md) | full CPU, Host↔GPU boundary, and GPU/VRAM requirements, gaps, and roadmap for AI |
 | [`docs/LIMITS.md`](docs/LIMITS.md) | measured comparison with tikv-jemallocator, and every known limit |
 | [`docs/REGRESSION_REPORT.md`](docs/REGRESSION_REPORT.md) | the regression campaign and its results |
 | [`docs/TESTING.md`](docs/TESTING.md) | how to run every test suite and tool |
